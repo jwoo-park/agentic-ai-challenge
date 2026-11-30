@@ -1,0 +1,25 @@
+:root{--ink:#1e2e27;--dim:#56645d;--green:#164832;--line:#d0dbcf;--canvas:#f5f7f3;--soft:#eaf2ec;--white:#fff}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{background:var(--canvas);color:var(--ink);font-family:"Pretendard","Malgun Gothic","Noto Sans KR",sans-serif;letter-spacing:-.45px;word-break:keep-all}
+main,figure,p,h1,h2,h3,dl,dd{margin:0}.figure{position:relative;width:1160px}.figure img{display:block;max-width:100%;height:auto}
+.board{display:grid;align-items:start;gap:36px;height:380px}
+figcaption,.label{font-size:19px;font-weight:700;color:var(--green);line-height:1.35;margin-bottom:11px}
+.excerpt{background:white;border:1px solid var(--line);border-radius:10px;padding:10px;overflow:hidden}
+.caption{font-size:17px;color:var(--dim);line-height:1.45;margin-top:9px}
+.radial{height:422px;overflow:hidden;background:white}.radial img{position:absolute;width:1160px;top:-142px;left:0}
+.projects{grid-template-columns:1fr 1.1fr}.projects .left img{height:295px;width:auto;margin:auto}.projects .right img{height:315px;width:auto;margin:auto}
+.workspace{grid-template-columns:1fr 1fr;height:386px}.workspace .excerpt{padding:8px 13px}
+.workspace .log img{width:100%;}.workspace .stage img{width:93%;}.workspace .stage .future{width:80%;height:auto;max-height:75px;object-fit:contain;object-position:left;margin-top:3px}
+.verify{grid-template-columns:745px 1fr;gap:32px;height:345px}.verify .excerpt{padding:0}
+.verify .table img{width:100%}.verify .rule img{height:250px;max-width:100%;object-fit:contain;margin:auto}
+.guides{display:grid;grid-template-columns:650px 1fr;gap:29px;height:365px;align-items:start}
+.guides .library{padding:8px}.guides .library img{max-height:303px;object-fit:contain;object-position:left}.guides .result{padding:11px}.guides .result img{width:100%}
+.guides .result .caption{margin-top:12px}
+.output{grid-template-columns:500px 1fr;height:390px}
+.output dl{border-top:1px solid var(--line)}.output dl div{display:grid;grid-template-columns:118px 1fr;gap:11px;align-items:center;border-bottom:1px solid var(--line);padding:11px 0}
+.output dt{font-size:19px;font-weight:700;color:var(--green)}.output dd{font-size:19px;line-height:1.42}
+.output .source{margin-top:13px;padding:7px 10px;background:white;border:1px solid var(--line);border-radius:6px}
+.output .source img{width:100%;max-height:74px;object-fit:contain;object-position:left}
+.output .report{padding:0 12px 8px}
+.output .report img{width:91%;margin:auto}
+.output .report img+img{margin-top:9px}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}

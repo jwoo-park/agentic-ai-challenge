@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>발표자료 도식 원본</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafbf6;color:#16332d;font:17px/1.55 "Noto Sans KR","Malgun Gothic",sans-serif}main{width:min(1100px,calc(100% - 48px));margin:40px auto}h1{font-size:34px;margin:0}p{color:#52665a;margin:8px 0 24px}ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(325px,1fr));gap:20px;list-style:none;margin:0;padding:0}li{border:1px solid #c7d4c6;border-radius:12px;padding:16px;background:white}img{width:100%;height:165px;object-fit:contain;background:#fafbf6;border-radius:6px}.links{display:flex;align-items:center;justify-content:space-between;margin-top:6px;gap:12px}a{color:#1d7058;text-underline-offset:3px}h2{font-size:18px;margin:0}small{white-space:nowrap}footer{margin:26px 0;color:#52665a}
+</style></head><body><main><h1>발표자료 도식 원본</h1><p>1·4·5·7·8장은 V5 데모에서 확대 캡처한 화면입니다. 3장은 저장소의 방사형 구조도, 6장은 V4 재검증과 V5 원문, 10장은 V5 작업물을 담은 공개 사이트 디자인 시안입니다.</p>
+<ul id="gallery"></ul><footer><a href="https://jwoo-park.github.io/agentic-ai-challenge/docs/v5/previews/project-home-preview.html">V5 데모 열기</a> · <a href="https://github.com/jwoo-park/agentic-ai-challenge/blob/3bf89267faaaf1f60773f933c4c22d4e71bf1586/evaluations/ppt-feedback/2026-11-30/figures/02-information-structure.svg">정보 연결 구조도 원본</a><br>Windows에서는 HTML 수정 후 <b>PNG 다시 만들기.cmd</b>를 실행하세요. 이 컴퓨터의 Codex 런타임 또는 Node.js·Playwright와 Chrome·Edge를 사용합니다.</footer></main>
+<script>
+const figures=[
+ ["01-cover","1장 · V5 홈과 산출물"],["03-structure","3장 · 기존 정보 연결 구조도"],["04-log","4장 · 프로젝트 홈과 캘린더"],
+ ["05-impact","5장 · 로그와 진행 상세"],["06-evidence","6장 · 변경과 재검증 시안"],["07-guidelines","7장 · 프리셋과 독립 평가"],
+ ["08-contribution","8장 · 산출물 미리보기"],["10-portfolio","10장 · 공개 포트폴리오 사이트"]
+];
+for(const [name,title] of figures){
+ const item=document.createElement("li");
+ const preview=document.createElement("a");preview.href=name+".html";
+ const img=document.createElement("img");img.src=name+".png";img.alt=title;preview.append(img);
+ const bar=document.createElement("div");bar.className="links";
+ const h=document.createElement("h2");h.textContent=title;
+ const small=document.createElement("small");const html=document.createElement("a");html.href=name+".html";html.textContent="HTML";
+ const png=document.createElement("a");png.href=name+".png";png.download=name+".png";png.textContent="PNG";
+ small.append(html,"  ·  ",png);bar.append(h,small);item.append(preview,bar);document.querySelector("#gallery").append(item);
+}
+</script></body></html>

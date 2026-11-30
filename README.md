@@ -1,5 +1,11 @@
 # 프로젝트 작업 기록 에이전트
 
+## 공모전 발표자료
+
+V5 데모 화면으로 프로젝트 정보 연결(Link), 맞춤형 AI 가이드라인(Guide), 개인 포트폴리오 구성(Folio)을 설명하는 10장 발표자료입니다.
+
+[발표자료 PDF](docs/v5/presentation/project-worklog-agent-v5.pdf) · [편집용 PowerPoint](docs/v5/presentation/project-worklog-agent-v5.pptx) · [HTML·PNG 원본 ZIP](docs/v5/presentation/figure-sources.zip) · [도식 미리보기](https://jwoo-park.github.io/agentic-ai-challenge/docs/v5/presentation/figures/)
+
 ## 프로젝트 소개 보고서
 
 [**프로젝트 전체 소개 · 필요성, 모든 기능, 이용 사례, 설문조사**](https://jwoo-park.github.io/agentic-ai-challenge/) (GitHub Pages)
