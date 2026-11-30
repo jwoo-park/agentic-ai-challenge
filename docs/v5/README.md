@@ -27,8 +27,10 @@
 
 ![독립 심사위원별 예시 점수와 근거 비교](screenshots/project-automatic-evaluation-preview.png)
 
-## 클릭 시안
+## 클릭 시안 체험 순서
 
-[시안 HTML](previews/project-home-preview.html)을 열어 **창업대회 준비 → 독립 평가 → 예시 불러오기 → 자동 평가 시작**으로 진행한다. GitHub에서는 HTML을 다운로드해 브라우저에서 열 수 있다. 산출물 안의 예시 이미지는 저장소를 함께 내려받으면 표시된다. **AI 프리셋 관리**에서는 저장된 설정과 평가 방향 요청 예시를 볼 수 있다.
+1. **변경·재검증**에서 `첫 반영 → 재검증 후`를 눌러 제출용 영상 행을 비교합니다. 공고를 대조한 후 빠졌던 심사용 영상 작업이 복구됩니다. [변경·재검증 시안](https://jwoo-park.github.io/agentic-ai-challenge/docs/v4/previews/project-change-revalidation.html)
+2. **창업대회 준비**에서 `진행 → HTML 시연 준비`를 펼쳐 완료한 점검과 남은 리허설을 봅니다. `작업 로그`에서 `심사용 영상 작업 복구` 항목의 `예시 공고`를 열면 근거가 보입니다. 상단의 `산출물`에서는 프로젝트 소개를 확인합니다. [프로젝트 상세 시안](https://jwoo-park.github.io/agentic-ai-challenge/docs/v5/previews/project-home-preview.html#contest)
+3. 같은 화면에서 `독립 평가 → 예시 불러오기 → 자동 평가 시작`을 누릅니다. 제출본과 기준은 한 번만 입력하고, 모든 세션이 끝나면 점수와 근거가 한 화면에 모입니다. [저장된 AI 프리셋](https://jwoo-park.github.io/agentic-ai-challenge/docs/v5/previews/project-home-preview.html#presets)
 
-시안은 브라우저에서 평가 입력 분리, 완료 상태, 결과 공개 시점을 재현한다. 프리셋 구성과 평가 답변은 예시이며, 모델 연결과 프로젝트 파일 자동 분석은 [동작·검증 기준](workflow.md)에 정의한 기획 범위다.
+재검증은 준비된 상태를 전환하는 시안입니다. 독립 평가는 브라우저에서 입력 분리와 결과 공개 시점을 재현하고, 프리셋과 평가 답변은 예시를 사용합니다. 모델 연결과 프로젝트 파일 자동 분석은 [동작·검증 기준](workflow.md)에 정의했습니다. [전체 체험 안내](https://jwoo-park.github.io/agentic-ai-challenge/#demo) · [V5 HTML 원본](previews/project-home-preview.html)

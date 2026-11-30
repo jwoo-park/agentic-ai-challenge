@@ -8,10 +8,13 @@
 
 ## 데모 페이지
 
-- [**V5 데모 페이지 열기**](https://jwoo-park.github.io/agentic-ai-challenge/docs/v5/previews/project-home-preview.html) (GitHub Pages 배포 활성화 후 이용 가능)
-- [HTML 시안 원본](docs/v5/previews/project-home-preview.html) (다운로드하여 브라우저에서 열기)
+창업대회를 준비하는 팀이 현장 시연을 영상에서 HTML로 바꾼 상황입니다. 하나의 변경이 계획과 기록에 어떻게 남는지 보고, 독립 평가 결과까지 확인할 수 있습니다.
 
-데모에서는 프로젝트 홈, 작업 기록, 공개 소개, AI 프리셋과 독립 평가 흐름을 예시 데이터로 체험할 수 있습니다. 실제 AI 모델 연동은 기획 범위입니다.
+1. **변경·재검증**에서 `첫 반영 → 재검증 후`를 눌러 누락된 심사용 영상 제출 작업이 복구되는 과정을 확인합니다. [재검증 시안](https://jwoo-park.github.io/agentic-ai-challenge/docs/v4/previews/project-change-revalidation.html)
+2. **창업대회 준비**에서 `진행 → HTML 시연 준비`를 펼칩니다. 작업 로그에서 복구 근거를 열고, 상단의 산출물에서 공개 소개를 미리 봅니다. [프로젝트 상세 시안](https://jwoo-park.github.io/agentic-ai-challenge/docs/v5/previews/project-home-preview.html#contest)
+3. 같은 화면에서 `독립 평가 → 예시 불러오기 → 자동 평가 시작`을 눌러 점수와 근거가 모이는 과정을 확인합니다. [저장된 AI 프리셋](https://jwoo-park.github.io/agentic-ai-challenge/docs/v5/previews/project-home-preview.html#presets)
+
+시안은 준비된 프로젝트 기록과 예시 평가 결과로 동작합니다. 실제 파일 분석과 모델 호출은 기획 범위입니다. [전체 체험 안내](https://jwoo-park.github.io/agentic-ai-challenge/#demo) · [V5 데모 홈](https://jwoo-park.github.io/agentic-ai-challenge/docs/v5/previews/project-home-preview.html) · [HTML 원본](docs/v5/previews/project-home-preview.html)
 
 **현재 버전 · v5 공모전 기획안**
 
